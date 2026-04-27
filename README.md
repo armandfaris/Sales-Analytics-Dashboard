@@ -34,3 +34,10 @@ Optimize Inventory: Prioritize stock replenishment for top-performing product ca
 Targeted Marketing: Shift promotional campaign spend to align with the start of the work week to maximize engagement with the core B2B customer base.
 
 Investigate September: Conduct a deeper audit into September's logistics and system operations to prevent revenue loss in future fiscal cycles.
+
+🔗 Live Demo
+[Click here to interact with the Live Dashboard]https://app.powerbi.com/groups/me/reports/5b97a839-d5be-46a2-ab3b-39315a89a682/c7f316788e0871230c21?experience=power-bi
+
+** Key Insight Section
+<img width="944" height="526" alt="image" src="https://github.com/user-attachments/assets/8c2ea308-7ed8-4c99-9cb5-f2fc4d1c4e85" />
+
