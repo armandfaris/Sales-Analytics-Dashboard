@@ -39,5 +39,6 @@ Investigate September: Conduct a deeper audit into September's logistics and sys
 [Click here to interact with the Live Dashboard]https://app.powerbi.com/groups/me/reports/5b97a839-d5be-46a2-ab3b-39315a89a682/c7f316788e0871230c21?experience=power-bi
 
 ** Key Insight Section
-<img width="944" height="526" alt="image" src="https://github.com/user-attachments/assets/8c2ea308-7ed8-4c99-9cb5-f2fc4d1c4e85" />
+<img width="889" height="500" alt="image" src="https://github.com/user-attachments/assets/b15b1fc6-a83f-4e97-8671-87d977f3816f" />
+
 
